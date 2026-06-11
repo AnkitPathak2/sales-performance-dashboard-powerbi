@@ -40,3 +40,11 @@ The dashboard helps analyze sales performance, profitability, discounts, and pro
 * Tables and Bookcases are loss-making sub-categories.
 * High discounts do not guarantee high profit.
 
+ ## Executive Summary
+
+![Executive Summary](Screenshots/Executive_Summary.png)
+
+## Product Analysis
+
+![Product Analysis](Screenshots/Product_Analysis.png)
+
