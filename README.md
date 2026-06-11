@@ -42,7 +42,7 @@ The dashboard helps analyze sales performance, profitability, discounts, and pro
 
  ## Executive Summary
 
-![Executive Summary](Screenshots/Executive_Summary.png)
+![Executive Summary](https://github.com/AnkitPathak2/sales-performance-dashboard-powerbi/blob/main/Executive_Summary.png)
 
 ## Product Analysis
 
