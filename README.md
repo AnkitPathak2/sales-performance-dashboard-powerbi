@@ -46,5 +46,5 @@ The dashboard helps analyze sales performance, profitability, discounts, and pro
 
 ## Product Analysis
 
-![Product Analysis](Screenshots/Product_Analysis.png)
+![Product Analysis](https://github.com/AnkitPathak2/sales-performance-dashboard-powerbi/blob/main/Product_Analysis.png)
 
